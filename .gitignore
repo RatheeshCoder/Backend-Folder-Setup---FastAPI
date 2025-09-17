@@ -1,0 +1,103 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+*.egg
+*.manifest
+*.spec
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+poetry.lock
+Pipfile.lock
+
+# -------------------------
+# Logs & Debug
+# -------------------------
+*.log
+*.out
+*.err
+logs/
+coverage/
+htmlcov/
+.coverage
+.cache/
+pytest_cache/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# -------------------------
+# Environment Files
+# -------------------------
+
+secrets.json
+config.yaml
+
+# -------------------------
+# Database / Data files
+# -------------------------
+*.db
+*.sqlite3
+*.sqlite
+*.sql
+*.tar.gz
+*.zip
+*.gz
+*.pkl
+*.h5
+*.faiss
+
+# -------------------------
+# Docker
+# -------------------------
+*.pid
+*.seed
+*.bak
+*.old
+docker-compose.override.yml
+
+# -------------------------
+# Node / Frontend (if present)
+# -------------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# -------------------------
+# Deployment / Infra
+# -------------------------
+deployments/*/values.local.yaml
+deployments/*/secrets/
+deployments/*/*.bak
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tfvars.json
